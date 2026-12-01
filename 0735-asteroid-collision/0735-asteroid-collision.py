@@ -5,7 +5,7 @@ class Solution:
         stack = []
         for current in asteroids:
 
-            while stack and stack[-1] > 0 and current < 0:
+            while stack and stack[-1] > 0 > current:       #stack>0>current 
 
                 if abs(current) > stack[-1]:
                     stack.pop()
