@@ -12,3 +12,10 @@ class Solution:
                     stack.pop()
 
         return "".join(stack)
+
+
+        # elif stack[-1] == 'a' and stack[-2] == 'z' or stack[-1] == 'z' and stack[-2] == 'a':
+        #             stack.pop()
+        #             stack.pop()
+
+        # does not handle z and a, because their ASCII difference is 25
