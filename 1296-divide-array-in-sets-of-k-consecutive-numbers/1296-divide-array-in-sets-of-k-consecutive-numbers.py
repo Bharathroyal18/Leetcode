@@ -17,7 +17,7 @@ class Solution:
                 count = d[num]
 
                 for i in range(k):
-                    if d.get(num + i, 0) < count:
+                    if d.get(num + i,0) < count:
                         return False
 
                     d[num + i] =  d[num + i] - count
