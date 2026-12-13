@@ -11,3 +11,9 @@ class Solution:
         
         return ans
         
+
+        # For s = "a1c1e1":
+        #     ord("a") → 97
+        #     int("1") → 1
+        #     97 + 1 → 98
+        #     chr(98) → "b"
