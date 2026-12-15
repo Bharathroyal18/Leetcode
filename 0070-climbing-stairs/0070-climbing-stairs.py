@@ -7,7 +7,7 @@ class Solution:
         if n == 2:
             return 2
 
-        ans = [0] * (n+1)
+        ans = [0] * (n+1)   #dynamic programming 
 
         ans[1] = 1
         ans[2] = 2
