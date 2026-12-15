@@ -1,6 +1,6 @@
-class Solution:
-    def tribonacci(self, n: int) -> int:
-
+class Solution(object):
+    def tribonacci(self, n):
+       
         if n == 0:
             return 0
 
@@ -17,3 +17,4 @@ class Solution:
             ans[i] = ans[i-1] + ans[i-2] + ans[i-3]
 
         return ans[n]
+        
