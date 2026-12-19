@@ -5,10 +5,10 @@ class Solution:
         for i in range(len(words)):
             ans=ans+words[i]
 
-            if ans==s:
+            if ans==s:       #iloveleetcode==iloveleetcode
                 return True
             
-            if len(ans)>len(s):
+            if len(ans)>len(s):   #iloveleetcodeapples(19)>iloveleetcode(13)
                 return False
         
         return False
