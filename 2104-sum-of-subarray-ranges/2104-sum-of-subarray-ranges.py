@@ -13,7 +13,7 @@ class Solution:
                 mx = max(mx, nums[j])
                 mn = min(mn, nums[j])
 
-                total += mx - mn
+                total = total + mx - mn
 
         return total
 
