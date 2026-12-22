@@ -8,12 +8,12 @@ class Solution:
             count = s
 
         elif s <= 16:
-            count = 8 + (s - 8) * 2
+            count = 8 + 2*(s - 8)
 
         elif s <= 24:
-            count = 8 + 8 * 2 + (s - 16) * 3
+            count = 8 + 2*8  + 3*(s - 16)
             
         else:
-            count = 8 + 8 * 2 + 8 * 3 + (s - 24) * 4
+            count = 8 + 2*8 + 3*8 + 4*(s - 24)
 
         return count
