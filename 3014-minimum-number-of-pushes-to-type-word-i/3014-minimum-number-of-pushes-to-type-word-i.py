@@ -17,3 +17,10 @@ class Solution:
             count = 8 + 2*8 + 3*8 + 4*(s - 24)
 
         return count
+
+  #Letters	       Pushes per letter    	Total pushes
+  
+    # a–h	            1	                    1 × 8
+    # i–p	            2	                    2 × 8
+    # q–x	            3	                    3 × 8
+    # y–z	            4	                    4 × 2
