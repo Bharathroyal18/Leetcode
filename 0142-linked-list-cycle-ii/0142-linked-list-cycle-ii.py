@@ -21,6 +21,6 @@ class Solution:
                     left = left.next
                     right = right.next
 
-                return left
+                return right
 
         return None
