@@ -1,7 +1,9 @@
 class Solution:
     def bulbSwitch(self, n: int) -> int:
 
-        return int(sqrt(n))
+        # return int(sqrt(n))
+        
+        return int(n ** 0.5)
          
          #if n=5 the bulb on at(1,4) sqrt of 5 is 2.236 (int(2.236))--> 2
 
