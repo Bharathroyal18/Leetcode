@@ -11,7 +11,7 @@ class Solution:
             val=[]
             
             for j in range(n):
-                if i&(1<<j):
+                if i&(1<<j):   #if it is non zero...append[nums[j]...[ if zero ignore]
                     val.append(nums[j])
             
             ans.append(val)
