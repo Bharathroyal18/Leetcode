@@ -6,7 +6,11 @@ class Solution:
             right=nums[mid:]
             self.sortArray(left)
             self.sortArray(right)
-            i=j=k=0
+
+            i=0
+            j=0
+            k=0
+            
             while i<len(left) and j<len(right):
                 if left[i]<right[j]:
                     nums[k]=left[i]
