@@ -9,3 +9,13 @@ class Solution:
                 ans=ans+s[i]
         
         return ans
+
+        # ans = ""
+
+        # for i in range(len(s)):
+        #     if 'A' <= s[i] <= 'Z':
+        #         ans = ans + chr(ord(s[i]) + 32)
+        #     else:
+        #         ans = ans + s[i]
+
+        # return ans
