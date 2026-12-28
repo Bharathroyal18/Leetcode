@@ -12,4 +12,4 @@ class Solution:
             else:
                 right = mid
 
-        return right
+        return right #left or right either one
