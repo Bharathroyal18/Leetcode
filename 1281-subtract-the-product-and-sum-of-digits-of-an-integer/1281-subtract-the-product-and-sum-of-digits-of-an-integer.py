@@ -1,6 +1,8 @@
 class Solution:
     def subtractProductAndSum(self, n: int) -> int:
+
         original=n
+        
         product=1
         while n!=0:
             val=n%10
