@@ -3,7 +3,7 @@ class Solution:
 
         ans=""
         for i in range(len(s)):
-            ans=ans+str(ord(s[i])-96)
+            ans=ans+str(ord(s[i])-96)  #ord("z") is 122...so 122-96=26
 
         val=int(ans)
 
