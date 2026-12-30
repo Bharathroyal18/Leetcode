@@ -10,6 +10,6 @@ class Solution:
                 if i >= len(strs[j]) or strs[0][i] != strs[j][i]:
                     return ans
 
-            ans += strs[0][i]
+            ans = ans + strs[0][i]
 
         return ans
