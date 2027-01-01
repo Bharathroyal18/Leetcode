@@ -4,7 +4,6 @@ class Solution:
         count = 0
 
         for i in range(len(nums)):
-
             freq = 0
 
             for j in range(i, len(nums)):
